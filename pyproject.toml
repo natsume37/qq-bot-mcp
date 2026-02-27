@@ -1,0 +1,27 @@
+[project]
+name = "qq-bot-mcp"
+version = "0.1.0"
+description = "QQ Bot MCP bridge for reusable project integration"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+	"qq-botpy",
+	"mcp>=1.12.0",
+	"python-dotenv>=1.0.1",
+]
+
+[project.scripts]
+qq-bot-mcp = "qq_bot_mcp.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+    "pytest-asyncio>=1.3.0",
+]
